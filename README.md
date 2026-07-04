@@ -1,4 +1,3 @@
-## Hi there 👋
 <h1 align="center">Hi 👋, I'm Manohar Kumar Chaudhary</h1>
 
 <h3 align="center">📊 Data Analyst | Business Intelligence Enthusiast | Power BI Developer</h3>
@@ -18,8 +17,8 @@ Passionate about transforming raw data into meaningful insights using <b>Python,
 - 🌱 Currently learning Advanced SQL & Deep Learning
 - 💼 Looking for Data Analytics Internship / Fresher opportunities
 - 📫 Reach me at: **mkchaudhary002@gmail.com**
-- 🔗 Portfolio:
-- 
+- 🔗 Portfolio: **https://github.com/mkchy/**
+
 
 ---
 
