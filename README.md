@@ -1,16 +1,80 @@
 ## Hi there 👋
+<h1 align="center">Hi 👋, I'm Manohar Kumar Chaudhary</h1>
 
-<!--
-**mkchy/mkchy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">📊 Data Analyst | Business Intelligence Enthusiast | Power BI Developer</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+Passionate about transforming raw data into meaningful insights using <b>Python, SQL, Power BI, Excel, and Machine Learning</b>.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Aspiring Data Analyst & Business Intelligence Analyst
+- 📊 Skilled in Data Cleaning, Analysis, and Visualization
+- 📈 Hands-on experience with Power BI, SQL, Python, and Excel
+- 🤖 Familiar with Machine Learning and Data Science projects
+- 🌱 Currently learning Advanced SQL & Deep Learning
+- 💼 Looking for Data Analytics Internship / Fresher opportunities
+- 📫 Reach me at: **mkchaudhary002@gmail.com**
+- 🔗 Portfolio:
+- 
+
+---
+
+## 🛠️ Skills & Tools
+
+### 📌 Programming
+- Python
+- SQL
+- Excel
+
+### 📊 Data Analytics
+- Power BI
+- Tableau
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+### 🤖 Machine Learning
+- Scikit-learn
+- Regression
+- Classification
+- Model Evaluation
+
+### 🗄 Database
+- MySQL
+- SQL Server
+
+---
+
+## 🚀 Projects
+
+### 📈 Sales Dashboard (Power BI)
+- Interactive dashboard with KPIs, sales trends, and profit analysis.
+
+### 🛒 Customer Churn Prediction
+- Machine Learning model to predict customer churn using Python.
+
+### 📊 HR Analytics Dashboard
+- Employee attrition analysis with Power BI.
+
+---
+
+## 📜 Certifications
+
+- Data Analytics
+- Power BI
+- SQL
+- Python for Data Science
+
+---
+
+## 📫 Connect with Me
+
+- 💼 LinkedIn: https://linkedin.com/in/mkchy
+- 📧 Email: mkchaudhary002@gmail.com
+
+---
